@@ -69,6 +69,8 @@ const RelatedProducts = ({ products }: RelatedProductsProps) => {
             <Link
               key={product.id}
               href={`/product-details?id=${product.id}`}
+              target="_blank"
+              rel="noopener noreferrer"
               className="group bg-background rounded-lg overflow-hidden shadow-warm-sm hover:shadow-warm-md transition-smooth focus:outline-none focus:ring-3 focus:ring-ring"
             >
               <div className="relative aspect-square overflow-hidden">
@@ -107,11 +109,11 @@ const RelatedProducts = ({ products }: RelatedProductsProps) => {
                 </div>
                 <div className="flex items-baseline gap-2">
                   <span className="text-lg font-bold text-primary">
-                    ${product.price.toFixed(2)}
+                  ₹{product.price.toFixed(2)}
                   </span>
                   {product.originalPrice && (
                     <span className="caption text-muted-foreground line-through">
-                      ${product.originalPrice.toFixed(2)}
+                      ₹{product.originalPrice.toFixed(2)}
                     </span>
                   )}
                 </div>
