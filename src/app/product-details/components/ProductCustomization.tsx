@@ -83,7 +83,7 @@ const ProductCustomization = ({
               <p className="font-medium">{size.label}</p>
               {size.priceModifier !== 0 && (
                 <p className="caption text-muted-foreground mt-1">
-                  {size.priceModifier > 0 ? '+' : ''}${size.priceModifier.toFixed(2)}
+                  {size.priceModifier > 0 ? '+' : ''}₹{size.priceModifier.toFixed(2)}
                 </p>
               )}
             </button>
@@ -109,7 +109,7 @@ const ProductCustomization = ({
               <p className="font-medium">{flavor.label}</p>
               {flavor.priceModifier !== 0 && (
                 <p className="caption text-muted-foreground mt-1">
-                  {flavor.priceModifier > 0 ? '+' : ''}${flavor.priceModifier.toFixed(2)}
+                  {flavor.priceModifier > 0 ? '+' : ''}₹{flavor.priceModifier.toFixed(2)}
                 </p>
               )}
             </button>
@@ -139,6 +139,7 @@ const ProductCustomization = ({
             className="w-20 h-12 text-center text-lg font-bold bg-input border border-border rounded-md focus:outline-none focus:ring-3 focus:ring-ring"
             min="1"
             max="99"
+            aria-label="Quantity input"
           />
           <button
             onClick={() => handleQuantityChange(1)}
@@ -174,19 +175,19 @@ const ProductCustomization = ({
         <div className="flex items-center justify-between mb-4">
           <span className="text-lg font-medium text-foreground">Total Price:</span>
           <span className="text-2xl font-bold text-primary">
-            ${calculateTotalPrice().toFixed(2)}
+          ₹{calculateTotalPrice().toFixed(2)}
           </span>
         </div>
 
         {/* Add to Cart Button */}
-        <button
+        {/* <button
           onClick={handleAddToCart}
           disabled={!inStock}
           className="w-full py-4 bg-primary text-primary-foreground rounded-md font-medium text-lg hover:bg-primary/90 transition-smooth disabled:opacity-50 disabled:cursor-not-allowed focus:outline-none focus:ring-3 focus:ring-ring focus:ring-offset-2 flex items-center justify-center gap-2"
         >
           <Icon name="ShoppingCartIcon" size={24} />
           {inStock ? 'Add to Cart' : 'Out of Stock'}
-        </button>
+        </button> */}
       </div>
     </div>
   );
