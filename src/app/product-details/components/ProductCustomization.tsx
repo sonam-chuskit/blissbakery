@@ -172,12 +172,12 @@ const ProductCustomization = ({
 
       {/* Price Summary */}
       <div className="pt-4 border-t border-border">
-        <div className="flex items-center justify-between mb-4">
+        {/* <div className="flex items-center justify-between mb-4">
           <span className="text-lg font-medium text-foreground">Total Price:</span>
           <span className="text-2xl font-bold text-primary">
           ₹{calculateTotalPrice().toFixed(2)}
           </span>
-        </div>
+        </div> */}
 
         {/* Add to Cart Button */}
         {/* <button
